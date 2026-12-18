@@ -1,0 +1,29 @@
+{
+  "status": "ready_to_close",
+  "reason": "The stable verdict covers this exact verified evidence pack.",
+  "approval_verdict_sha256": "8afcab3af4500263e25841835c574465438b8d77f4afc5def62c2ee9daacbfd3",
+  "approved_baseline_sha256": "f76802b263223c02233b23d490c3d84a3ef1f7772df3ebdc26ff92de08f3ea30",
+  "restored_at": "2026-12-20T04:00:00+00:00",
+  "stability_evaluated_at": "2026-12-20T04:10:00+00:00",
+  "latest_evaluated_at": "2026-12-20T04:10:00+00:00",
+  "evaluated_manifest_sha256": "9ea2e08a5b21c7bff368593c916edb00cb266a77424837d728679456de495d6a",
+  "latest_manifest_sha256": "9ea2e08a5b21c7bff368593c916edb00cb266a77424837d728679456de495d6a",
+  "open_checks": [],
+  "report_changes": [],
+  "stability": {
+    "status": "stable",
+    "approval_verdict_sha256": "8afcab3af4500263e25841835c574465438b8d77f4afc5def62c2ee9daacbfd3",
+    "approved_baseline_sha256": "f76802b263223c02233b23d490c3d84a3ef1f7772df3ebdc26ff92de08f3ea30",
+    "restored_at": "2026-12-20T04:00:00+00:00",
+    "evaluated_at": "2026-12-20T04:10:00+00:00",
+    "window_start": "2026-12-20T04:05:00+00:00",
+    "healthy_seconds": 300.0,
+    "passing_snapshots": 3,
+    "policy": {
+      "minimum_passing_snapshots": 3,
+      "minimum_healthy_seconds": 300,
+      "maximum_gap_seconds": 180
+    },
+    "interruptions": []
+  }
+}
