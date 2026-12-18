@@ -35,4 +35,13 @@ Valid decisions write `receipt.md` and `verdict.json` to a new directory. Mixed 
 
 Run unit tests with `python3 -m unittest discover -s tests -v`. GitHub Actions rebuilds the example packs and verifies all five outcomes against released dependencies.
 
+CI requires at least 95% combined line and branch coverage for the closeout gate. To check it locally with Python 3.14:
+
+```bash
+python -m pip install coverage==7.15.4
+python -m coverage run --branch --source=closeout -m unittest discover -s tests -v
+python -m coverage json -o coverage.json
+python -c 'import json; raise SystemExit(json.load(open("coverage.json"))["totals"]["percent_covered"] < 95)'
+```
+
 [Changelog](CHANGELOG.md)
