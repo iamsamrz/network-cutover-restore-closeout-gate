@@ -7,6 +7,8 @@
 
 Check whether a cutover restore is ready to close against the latest saved evidence. The CLI reruns the [Restore Stability Gate](https://github.com/iamsamrz/network-cutover-restore-stability-gate) on the supplied history and verifies the latest [Restore Evidence Pack](https://github.com/iamsamrz/network-cutover-restore-evidence-pack) separately. Both the evaluated and latest manifest digests appear in the receipt.
 
+[Read the two-site restore walkthrough](docs/two-site/README.md) for the full approval-to-closeout flow and sample reports.
+
 ## Quick start
 
 From this checkout with Python 3.9 or later, fetch the two released tools and try the bundled fictional two-site packs:
