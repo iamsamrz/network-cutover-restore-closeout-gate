@@ -1,0 +1,4 @@
+{
+  "status": "invalid_evidence",
+  "error": "mixed restores: approval, approved baseline or restore time differs"
+}
