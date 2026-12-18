@@ -9,6 +9,8 @@ Check whether a cutover restore is ready to close against the latest saved evide
 
 [Read the two-site restore walkthrough](docs/two-site/README.md) for the full approval-to-closeout flow and sample reports.
 
+[Try the live two-site closeout demo](https://www.samzemeer.com/#restore-closeout-demo) to compare healthy evidence with stale Site B optics.
+
 ## Quick start
 
 From this checkout with Python 3.9 or later, fetch the two released tools and try the bundled fictional two-site packs:
