@@ -23,5 +23,6 @@ The walkthrough runs offline once the tools and fixtures are available. All site
 | A healthy pack arrives at 04:12 UTC after the 04:10 stability evaluation. | **Recheck stability.** Include the new pack in the evaluation before closing. | [Markdown](recheck/receipt.md) · [JSON](recheck/verdict.json) |
 | Site B has an optics observation from 04:08 UTC when checked at 04:12 UTC. | **Keep open.** Site B’s evidence exceeds the 120-second freshness limit. | [Markdown](stale/receipt.md) · [JSON](stale/verdict.json) |
 | At 04:12 UTC, Site A’s routing neighbor is idle when it should be established. | **Keep open.** Site A failed its routing check. | [Markdown](failed/receipt.md) · [JSON](failed/verdict.json) |
+| The latest pack belongs to a different restore. | **Invalid evidence.** The restore identity differs. | [JSON rejection report](mixed/verdict.json) |
 
-The saved reports came from the [GitHub Actions run](https://github.com/iamsamrz/network-cutover-restore-closeout-gate/actions/runs/50196980068). The same run rejects a pack from a different restore. To reproduce the ready case locally, follow the [quick start](../../README.md#quick-start). The [demo script](../../examples/two_site.py) generates all five cases for CI.
+The saved reports came from the [GitHub Actions run](https://github.com/iamsamrz/network-cutover-restore-closeout-gate/actions/runs/50196980068). To reproduce the ready case locally, follow the [quick start](../../README.md#quick-start). The [demo script](../../examples/two_site.py) generates all five cases for CI.
